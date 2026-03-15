@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base: #262626 — grises y negros, sin tonos fríos */
+:root {
+  --surface: #262626;
+  --surface-elevated: #2d2d2d;
+  --surface-overlay: #1a1a1a;
+  --border: #404040;
+  --border-subtle: #333333;
+  --text-primary: #fafafa;
+  --text-secondary: #d4d4d4;
+  --text-muted: #737373;
+}
+
+/* Barras de scroll minimalistas */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #525252 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #525252;
+  border-radius: 3px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #737373;
+}

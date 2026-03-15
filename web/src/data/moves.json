@@ -1,0 +1,1334 @@
+{
+  "Acid Armor": {
+    "name": "acid-armor",
+    "type": "poison",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Aerial Ace": {
+    "name": "aerial-ace",
+    "type": "flying",
+    "power": 60,
+    "damage_class": "physical"
+  },
+  "Aerial ace": {
+    "name": "aerial-ace",
+    "type": "flying",
+    "power": 60,
+    "damage_class": "physical"
+  },
+  "Agility": {
+    "name": "agility",
+    "type": "psychic",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Air Cutter": {
+    "name": "air-cutter",
+    "type": "flying",
+    "power": 60,
+    "damage_class": "special"
+  },
+  "Air Slash": {
+    "name": "air-slash",
+    "type": "flying",
+    "power": 75,
+    "damage_class": "special"
+  },
+  "Amnesia": {
+    "name": "amnesia",
+    "type": "psychic",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Ancient Power": {
+    "name": "ancient-power",
+    "type": "rock",
+    "power": 60,
+    "damage_class": "special"
+  },
+  "Aqua Jet": {
+    "name": "aqua-jet",
+    "type": "water",
+    "power": 40,
+    "damage_class": "physical"
+  },
+  "Aqua Tail": {
+    "name": "aqua-tail",
+    "type": "water",
+    "power": 90,
+    "damage_class": "physical"
+  },
+  "Attract": {
+    "name": "attract",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Aura Sphere": {
+    "name": "aura-sphere",
+    "type": "fighting",
+    "power": 80,
+    "damage_class": "special"
+  },
+  "Baton Pass": {
+    "name": "baton-pass",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Bind": {
+    "name": "bind",
+    "type": "normal",
+    "power": 15,
+    "damage_class": "physical"
+  },
+  "Bite": {
+    "name": "bite",
+    "type": "dark",
+    "power": 60,
+    "damage_class": "physical"
+  },
+  "Blaze Kick": {
+    "name": "blaze-kick",
+    "type": "fire",
+    "power": 85,
+    "damage_class": "physical"
+  },
+  "Blizzard": {
+    "name": "blizzard",
+    "type": "ice",
+    "power": 110,
+    "damage_class": "special"
+  },
+  "Body Slam": {
+    "name": "body-slam",
+    "type": "normal",
+    "power": 85,
+    "damage_class": "physical"
+  },
+  "Bounce": {
+    "name": "bounce",
+    "type": "flying",
+    "power": 85,
+    "damage_class": "physical"
+  },
+  "Brave Bird": {
+    "name": "brave-bird",
+    "type": "flying",
+    "power": 120,
+    "damage_class": "physical"
+  },
+  "Brick Break": {
+    "name": "brick-break",
+    "type": "fighting",
+    "power": 75,
+    "damage_class": "physical"
+  },
+  "Bug Bite": {
+    "name": "bug-bite",
+    "type": "bug",
+    "power": 60,
+    "damage_class": "physical"
+  },
+  "Bug Buzz": {
+    "name": "bug-buzz",
+    "type": "bug",
+    "power": 90,
+    "damage_class": "special"
+  },
+  "Bullet Punch": {
+    "name": "bullet-punch",
+    "type": "steel",
+    "power": 40,
+    "damage_class": "physical"
+  },
+  "Bullet Seed": {
+    "name": "bullet-seed",
+    "type": "grass",
+    "power": 25,
+    "damage_class": "physical"
+  },
+  "Calm Mind": {
+    "name": "calm-mind",
+    "type": "psychic",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Charge Beam": {
+    "name": "charge-beam",
+    "type": "electric",
+    "power": 50,
+    "damage_class": "special"
+  },
+  "Chatter": {
+    "name": "chatter",
+    "type": "flying",
+    "power": 65,
+    "damage_class": "special"
+  },
+  "Close Combat": {
+    "name": "close-combat",
+    "type": "fighting",
+    "power": 120,
+    "damage_class": "physical"
+  },
+  "Confuse Ray": {
+    "name": "confuse-ray",
+    "type": "ghost",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Confusion": {
+    "name": "confusion",
+    "type": "psychic",
+    "power": 50,
+    "damage_class": "special"
+  },
+  "Cotton Spore": {
+    "name": "cotton-spore",
+    "type": "grass",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Counter": {
+    "name": "counter",
+    "type": "fighting",
+    "power": null,
+    "damage_class": "physical"
+  },
+  "Cross Chop": {
+    "name": "cross-chop",
+    "type": "fighting",
+    "power": 100,
+    "damage_class": "physical"
+  },
+  "Cross Poison": {
+    "name": "cross-poison",
+    "type": "poison",
+    "power": 70,
+    "damage_class": "physical"
+  },
+  "Crunch": {
+    "name": "crunch",
+    "type": "dark",
+    "power": 80,
+    "damage_class": "physical"
+  },
+  "Crush Claw": {
+    "name": "crush-claw",
+    "type": "normal",
+    "power": 75,
+    "damage_class": "physical"
+  },
+  "Curse": {
+    "name": "curse",
+    "type": "ghost",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Cut": {
+    "name": "cut",
+    "type": "normal",
+    "power": 50,
+    "damage_class": "physical"
+  },
+  "Dark Pulse": {
+    "name": "dark-pulse",
+    "type": "dark",
+    "power": 80,
+    "damage_class": "special"
+  },
+  "Destiny Bond": {
+    "name": "destiny-bond",
+    "type": "ghost",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Detect": {
+    "name": "detect",
+    "type": "fighting",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Dig": {
+    "name": "dig",
+    "type": "ground",
+    "power": 80,
+    "damage_class": "physical"
+  },
+  "Disable": {
+    "name": "disable",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Dizzy Punch": {
+    "name": "dizzy-punch",
+    "type": "normal",
+    "power": 70,
+    "damage_class": "physical"
+  },
+  "Double Kick": {
+    "name": "double-kick",
+    "type": "fighting",
+    "power": 30,
+    "damage_class": "physical"
+  },
+  "Double Team": {
+    "name": "double-team",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Double-Edge": {
+    "name": "double-edge",
+    "type": "normal",
+    "power": 120,
+    "damage_class": "physical"
+  },
+  "Draco Meteor": {
+    "name": "draco-meteor",
+    "type": "dragon",
+    "power": 130,
+    "damage_class": "special"
+  },
+  "Dragon Claw": {
+    "name": "dragon-claw",
+    "type": "dragon",
+    "power": 80,
+    "damage_class": "physical"
+  },
+  "Dragon Dance": {
+    "name": "dragon-dance",
+    "type": "dragon",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Dragon Pulse": {
+    "name": "dragon-pulse",
+    "type": "dragon",
+    "power": 85,
+    "damage_class": "special"
+  },
+  "DragonBreath": {
+    "name": "dragon-breath",
+    "type": "dragon",
+    "power": 60,
+    "damage_class": "special"
+  },
+  "Drain Punch": {
+    "name": "drain-punch",
+    "type": "fighting",
+    "power": 75,
+    "damage_class": "physical"
+  },
+  "Dream Eater": {
+    "name": "dream-eater",
+    "type": "psychic",
+    "power": 100,
+    "damage_class": "special"
+  },
+  "Drill Peck": {
+    "name": "drill-peck",
+    "type": "flying",
+    "power": 80,
+    "damage_class": "physical"
+  },
+  "Dynamic Punch": {
+    "name": "dynamic-punch",
+    "type": "fighting",
+    "power": 100,
+    "damage_class": "physical"
+  },
+  "Earth Power": {
+    "name": "earth-power",
+    "type": "ground",
+    "power": 90,
+    "damage_class": "special"
+  },
+  "Earthquake": {
+    "name": "earthquake",
+    "type": "ground",
+    "power": 100,
+    "damage_class": "physical"
+  },
+  "Embargo": {
+    "name": "embargo",
+    "type": "dark",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Encore": {
+    "name": "encore",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Endeavor": {
+    "name": "endeavor",
+    "type": "normal",
+    "power": null,
+    "damage_class": "physical"
+  },
+  "Endure": {
+    "name": "endure",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Energy Ball": {
+    "name": "energy-ball",
+    "type": "grass",
+    "power": 90,
+    "damage_class": "special"
+  },
+  "Eruption": {
+    "name": "eruption",
+    "type": "fire",
+    "power": 150,
+    "damage_class": "special"
+  },
+  "Explosion": {
+    "name": "explosion",
+    "type": "normal",
+    "power": 250,
+    "damage_class": "physical"
+  },
+  "Extreme Speed": {
+    "name": "extreme-speed",
+    "type": "normal",
+    "power": 80,
+    "damage_class": "physical"
+  },
+  "Fake Out": {
+    "name": "fake-out",
+    "type": "normal",
+    "power": 40,
+    "damage_class": "physical"
+  },
+  "Fake Tears": {
+    "name": "fake-tears",
+    "type": "dark",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Fire Blast": {
+    "name": "fire-blast",
+    "type": "fire",
+    "power": 110,
+    "damage_class": "special"
+  },
+  "Fire Fang": {
+    "name": "fire-fang",
+    "type": "fire",
+    "power": 65,
+    "damage_class": "physical"
+  },
+  "Fire Punch": {
+    "name": "fire-punch",
+    "type": "fire",
+    "power": 75,
+    "damage_class": "physical"
+  },
+  "Flame Wheel": {
+    "name": "flame-wheel",
+    "type": "fire",
+    "power": 60,
+    "damage_class": "physical"
+  },
+  "Flamethrower": {
+    "name": "flamethrower",
+    "type": "fire",
+    "power": 90,
+    "damage_class": "special"
+  },
+  "Flare Blitz": {
+    "name": "flare-blitz",
+    "type": "fire",
+    "power": 120,
+    "damage_class": "physical"
+  },
+  "Flash": {
+    "name": "flash",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Flash Cannon": {
+    "name": "flash-cannon",
+    "type": "steel",
+    "power": 80,
+    "damage_class": "special"
+  },
+  "Fly": {
+    "name": "fly",
+    "type": "flying",
+    "power": 90,
+    "damage_class": "physical"
+  },
+  "Focus Blast": {
+    "name": "focus-blast",
+    "type": "fighting",
+    "power": 120,
+    "damage_class": "special"
+  },
+  "Focus Energy": {
+    "name": "focus-energy",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Focus Punch": {
+    "name": "focus-punch",
+    "type": "fighting",
+    "power": 150,
+    "damage_class": "physical"
+  },
+  "Frustration": {
+    "name": "frustration",
+    "type": "normal",
+    "power": null,
+    "damage_class": "physical"
+  },
+  "Fury Attack": {
+    "name": "fury-attack",
+    "type": "normal",
+    "power": 15,
+    "damage_class": "physical"
+  },
+  "Fury Cutter": {
+    "name": "fury-cutter",
+    "type": "bug",
+    "power": 40,
+    "damage_class": "physical"
+  },
+  "Giga Drain": {
+    "name": "giga-drain",
+    "type": "grass",
+    "power": 75,
+    "damage_class": "special"
+  },
+  "Grass Knot": {
+    "name": "grass-knot",
+    "type": "grass",
+    "power": null,
+    "damage_class": "special"
+  },
+  "Growl": {
+    "name": "growl",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Growth": {
+    "name": "growth",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Gunk Shot": {
+    "name": "gunk-shot",
+    "type": "poison",
+    "power": 120,
+    "damage_class": "physical"
+  },
+  "Gyro Ball": {
+    "name": "gyro-ball",
+    "type": "steel",
+    "power": null,
+    "damage_class": "physical"
+  },
+  "Hammer Arm": {
+    "name": "hammer-arm",
+    "type": "fighting",
+    "power": 100,
+    "damage_class": "physical"
+  },
+  "Haze": {
+    "name": "haze",
+    "type": "ice",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Head Smash": {
+    "name": "head-smash",
+    "type": "rock",
+    "power": 150,
+    "damage_class": "physical"
+  },
+  "Heat Wave": {
+    "name": "heat-wave",
+    "type": "fire",
+    "power": 95,
+    "damage_class": "special"
+  },
+  "Hidden Power": {
+    "name": "hidden-power",
+    "type": "normal",
+    "power": 60,
+    "damage_class": "special"
+  },
+  "Hydro Pump": {
+    "name": "hydro-pump",
+    "type": "water",
+    "power": 110,
+    "damage_class": "special"
+  },
+  "Hyper Fang": {
+    "name": "hyper-fang",
+    "type": "normal",
+    "power": 80,
+    "damage_class": "physical"
+  },
+  "Hyper Voice": {
+    "name": "hyper-voice",
+    "type": "normal",
+    "power": 90,
+    "damage_class": "special"
+  },
+  "Hypnosis": {
+    "name": "hypnosis",
+    "type": "psychic",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Ice Beam": {
+    "name": "ice-beam",
+    "type": "ice",
+    "power": 90,
+    "damage_class": "special"
+  },
+  "Ice Fang": {
+    "name": "ice-fang",
+    "type": "ice",
+    "power": 65,
+    "damage_class": "physical"
+  },
+  "Ice Punch": {
+    "name": "ice-punch",
+    "type": "ice",
+    "power": 75,
+    "damage_class": "physical"
+  },
+  "Ice Shard": {
+    "name": "ice-shard",
+    "type": "ice",
+    "power": 40,
+    "damage_class": "physical"
+  },
+  "Icy Wind": {
+    "name": "icy-wind",
+    "type": "ice",
+    "power": 55,
+    "damage_class": "special"
+  },
+  "Iron Head": {
+    "name": "iron-head",
+    "type": "steel",
+    "power": 80,
+    "damage_class": "physical"
+  },
+  "Iron Tail": {
+    "name": "iron-tail",
+    "type": "steel",
+    "power": 100,
+    "damage_class": "physical"
+  },
+  "Jump Kick": {
+    "name": "jump-kick",
+    "type": "fighting",
+    "power": 100,
+    "damage_class": "physical"
+  },
+  "Knock Off": {
+    "name": "knock-off",
+    "type": "dark",
+    "power": 65,
+    "damage_class": "physical"
+  },
+  "Lava Plume": {
+    "name": "lava-plume",
+    "type": "fire",
+    "power": 80,
+    "damage_class": "special"
+  },
+  "Leaf Blade": {
+    "name": "leaf-blade",
+    "type": "grass",
+    "power": 90,
+    "damage_class": "physical"
+  },
+  "Leaf Storm": {
+    "name": "leaf-storm",
+    "type": "grass",
+    "power": 130,
+    "damage_class": "special"
+  },
+  "Leech Seed": {
+    "name": "leech-seed",
+    "type": "grass",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Leer": {
+    "name": "leer",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Light Screen": {
+    "name": "light-screen",
+    "type": "psychic",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Lovely Kiss": {
+    "name": "lovely-kiss",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Low Kick": {
+    "name": "low-kick",
+    "type": "fighting",
+    "power": null,
+    "damage_class": "physical"
+  },
+  "Mach Punch": {
+    "name": "mach-punch",
+    "type": "fighting",
+    "power": 40,
+    "damage_class": "physical"
+  },
+  "Magical Leaf": {
+    "name": "magical-leaf",
+    "type": "grass",
+    "power": 60,
+    "damage_class": "special"
+  },
+  "Magnet Rise": {
+    "name": "magnet-rise",
+    "type": "electric",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Mean Look": {
+    "name": "mean-look",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Megahorn": {
+    "name": "megahorn",
+    "type": "bug",
+    "power": 120,
+    "damage_class": "physical"
+  },
+  "Metal Claw": {
+    "name": "metal-claw",
+    "type": "steel",
+    "power": 50,
+    "damage_class": "physical"
+  },
+  "Milk Drink": {
+    "name": "milk-drink",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Mirror Coat": {
+    "name": "mirror-coat",
+    "type": "psychic",
+    "power": null,
+    "damage_class": "special"
+  },
+  "Mirror Move": {
+    "name": "mirror-move",
+    "type": "flying",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Morning Sun": {
+    "name": "morning-sun",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Mud Slap": {
+    "name": "mud-slap",
+    "type": "ground",
+    "power": 20,
+    "damage_class": "special"
+  },
+  "Muddy Water": {
+    "name": "muddy-water",
+    "type": "water",
+    "power": 90,
+    "damage_class": "special"
+  },
+  "Nasty Plot": {
+    "name": "nasty-plot",
+    "type": "dark",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Needle Arm": {
+    "name": "needle-arm",
+    "type": "grass",
+    "power": 60,
+    "damage_class": "physical"
+  },
+  "Night Shade": {
+    "name": "night-shade",
+    "type": "ghost",
+    "power": null,
+    "damage_class": "special"
+  },
+  "Night Slash": {
+    "name": "night-slash",
+    "type": "dark",
+    "power": 70,
+    "damage_class": "physical"
+  },
+  "Ominous Wind": {
+    "name": "ominous-wind",
+    "type": "ghost",
+    "power": 60,
+    "damage_class": "special"
+  },
+  "Outrage": {
+    "name": "outrage",
+    "type": "dragon",
+    "power": 120,
+    "damage_class": "physical"
+  },
+  "Overheat": {
+    "name": "overheat",
+    "type": "fire",
+    "power": 130,
+    "damage_class": "special"
+  },
+  "Pain Split": {
+    "name": "pain-split",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Payback": {
+    "name": "payback",
+    "type": "dark",
+    "power": 50,
+    "damage_class": "physical"
+  },
+  "Peck": {
+    "name": "peck",
+    "type": "flying",
+    "power": 35,
+    "damage_class": "physical"
+  },
+  "Perish Song": {
+    "name": "perish-song",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Petal Dance": {
+    "name": "petal-dance",
+    "type": "grass",
+    "power": 120,
+    "damage_class": "special"
+  },
+  "Poison Fang": {
+    "name": "poison-fang",
+    "type": "poison",
+    "power": 50,
+    "damage_class": "physical"
+  },
+  "Poison Jab": {
+    "name": "poison-jab",
+    "type": "poison",
+    "power": 80,
+    "damage_class": "physical"
+  },
+  "Power Gem": {
+    "name": "power-gem",
+    "type": "rock",
+    "power": 80,
+    "damage_class": "special"
+  },
+  "Power Whip": {
+    "name": "power-whip",
+    "type": "grass",
+    "power": 120,
+    "damage_class": "physical"
+  },
+  "Protect": {
+    "name": "protect",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Psybeam": {
+    "name": "psybeam",
+    "type": "psychic",
+    "power": 65,
+    "damage_class": "special"
+  },
+  "Psychic": {
+    "name": "psychic",
+    "type": "psychic",
+    "power": 90,
+    "damage_class": "special"
+  },
+  "Psycho Cut": {
+    "name": "psycho-cut",
+    "type": "psychic",
+    "power": 70,
+    "damage_class": "physical"
+  },
+  "Quick Attack": {
+    "name": "quick-attack",
+    "type": "normal",
+    "power": 40,
+    "damage_class": "physical"
+  },
+  "Rain Dance": {
+    "name": "rain-dance",
+    "type": "water",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Recover": {
+    "name": "recover",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Reflect": {
+    "name": "reflect",
+    "type": "psychic",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Rest": {
+    "name": "rest",
+    "type": "psychic",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Roar": {
+    "name": "roar",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Rock Slide": {
+    "name": "rock-slide",
+    "type": "rock",
+    "power": 75,
+    "damage_class": "physical"
+  },
+  "Rock Smash": {
+    "name": "rock-smash",
+    "type": "fighting",
+    "power": 40,
+    "damage_class": "physical"
+  },
+  "Rock slide": {
+    "name": "rock-slide",
+    "type": "rock",
+    "power": 75,
+    "damage_class": "physical"
+  },
+  "Rollout": {
+    "name": "rollout",
+    "type": "rock",
+    "power": 30,
+    "damage_class": "physical"
+  },
+  "Roost": {
+    "name": "roost",
+    "type": "flying",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Screech": {
+    "name": "screech",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Seed Bomb": {
+    "name": "seed-bomb",
+    "type": "grass",
+    "power": 80,
+    "damage_class": "physical"
+  },
+  "Shadow Ball": {
+    "name": "shadow-ball",
+    "type": "ghost",
+    "power": 80,
+    "damage_class": "special"
+  },
+  "Shadow Claw": {
+    "name": "shadow-claw",
+    "type": "ghost",
+    "power": 70,
+    "damage_class": "physical"
+  },
+  "Shadow Sneak": {
+    "name": "shadow-sneak",
+    "type": "ghost",
+    "power": 40,
+    "damage_class": "physical"
+  },
+  "Shock Wave": {
+    "name": "shock-wave",
+    "type": "electric",
+    "power": 60,
+    "damage_class": "special"
+  },
+  "Signal Beam": {
+    "name": "signal-beam",
+    "type": "bug",
+    "power": 75,
+    "damage_class": "special"
+  },
+  "Silver Wind": {
+    "name": "silver-wind",
+    "type": "bug",
+    "power": 60,
+    "damage_class": "special"
+  },
+  "Skill Swap": {
+    "name": "skill-swap",
+    "type": "psychic",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Slash": {
+    "name": "slash",
+    "type": "normal",
+    "power": 70,
+    "damage_class": "physical"
+  },
+  "Sleep Powder": {
+    "name": "sleep-powder",
+    "type": "grass",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Sleep Talk": {
+    "name": "sleep-talk",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Sludge Bomb": {
+    "name": "sludge-bomb",
+    "type": "poison",
+    "power": 90,
+    "damage_class": "special"
+  },
+  "Solar Beam": {
+    "name": "solar-beam",
+    "type": "grass",
+    "power": 120,
+    "damage_class": "special"
+  },
+  "SonicBoom": {
+    "name": "sonic-boom",
+    "type": "normal",
+    "power": null,
+    "damage_class": "special"
+  },
+  "Spark": {
+    "name": "spark",
+    "type": "electric",
+    "power": 65,
+    "damage_class": "physical"
+  },
+  "Spider Web": {
+    "name": "spider-web",
+    "type": "bug",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Spikes": {
+    "name": "spikes",
+    "type": "ground",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Spore": {
+    "name": "spore",
+    "type": "grass",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Steel Wing": {
+    "name": "steel-wing",
+    "type": "steel",
+    "power": 70,
+    "damage_class": "physical"
+  },
+  "Stomp": {
+    "name": "stomp",
+    "type": "normal",
+    "power": 65,
+    "damage_class": "physical"
+  },
+  "Stone Edge": {
+    "name": "stone-edge",
+    "type": "rock",
+    "power": 100,
+    "damage_class": "physical"
+  },
+  "Stun Spore": {
+    "name": "stun-spore",
+    "type": "grass",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Substitute": {
+    "name": "substitute",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Sucker Punch": {
+    "name": "sucker-punch",
+    "type": "dark",
+    "power": 70,
+    "damage_class": "physical"
+  },
+  "Sunny Day": {
+    "name": "sunny-day",
+    "type": "fire",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Super Fang": {
+    "name": "super-fang",
+    "type": "normal",
+    "power": null,
+    "damage_class": "physical"
+  },
+  "Superpower": {
+    "name": "superpower",
+    "type": "fighting",
+    "power": 120,
+    "damage_class": "physical"
+  },
+  "Supersonic": {
+    "name": "supersonic",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Surf": {
+    "name": "surf",
+    "type": "water",
+    "power": 90,
+    "damage_class": "special"
+  },
+  "Swagger": {
+    "name": "swagger",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Swords Dance": {
+    "name": "swords-dance",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Synthesis": {
+    "name": "synthesis",
+    "type": "grass",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Tackle": {
+    "name": "tackle",
+    "type": "normal",
+    "power": 40,
+    "damage_class": "physical"
+  },
+  "Tailwind": {
+    "name": "tailwind",
+    "type": "flying",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Take Down": {
+    "name": "take-down",
+    "type": "normal",
+    "power": 90,
+    "damage_class": "physical"
+  },
+  "Teeter Dance": {
+    "name": "teeter-dance",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Thunder": {
+    "name": "thunder",
+    "type": "electric",
+    "power": 110,
+    "damage_class": "special"
+  },
+  "Thunder Fang": {
+    "name": "thunder-fang",
+    "type": "electric",
+    "power": 65,
+    "damage_class": "physical"
+  },
+  "Thunder Punch": {
+    "name": "thunder-punch",
+    "type": "electric",
+    "power": 75,
+    "damage_class": "physical"
+  },
+  "Thunder Wave": {
+    "name": "thunder-wave",
+    "type": "electric",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Thunderbolt": {
+    "name": "thunderbolt",
+    "type": "electric",
+    "power": 90,
+    "damage_class": "special"
+  },
+  "Torment": {
+    "name": "torment",
+    "type": "dark",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Toxic": {
+    "name": "toxic",
+    "type": "poison",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Toxic Spikes": {
+    "name": "toxic-spikes",
+    "type": "poison",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Trick Room": {
+    "name": "trick-room",
+    "type": "psychic",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Twineedle": {
+    "name": "twineedle",
+    "type": "bug",
+    "power": 25,
+    "damage_class": "physical"
+  },
+  "U-Turn": {
+    "name": "u-turn",
+    "type": "bug",
+    "power": 70,
+    "damage_class": "physical"
+  },
+  "Uproar": {
+    "name": "uproar",
+    "type": "normal",
+    "power": 90,
+    "damage_class": "special"
+  },
+  "Vital Throw": {
+    "name": "vital-throw",
+    "type": "fighting",
+    "power": 70,
+    "damage_class": "physical"
+  },
+  "Water Pulse": {
+    "name": "water-pulse",
+    "type": "water",
+    "power": 60,
+    "damage_class": "special"
+  },
+  "Waterfall": {
+    "name": "waterfall",
+    "type": "water",
+    "power": 80,
+    "damage_class": "physical"
+  },
+  "Weather Ball": {
+    "name": "weather-ball",
+    "type": "normal",
+    "power": 50,
+    "damage_class": "special"
+  },
+  "Whirlpool": {
+    "name": "whirlpool",
+    "type": "water",
+    "power": 35,
+    "damage_class": "special"
+  },
+  "Whirlwind": {
+    "name": "whirlwind",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Will-O-Wisp": {
+    "name": "will-o-wisp",
+    "type": "fire",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Wing Attack": {
+    "name": "wing-attack",
+    "type": "flying",
+    "power": 60,
+    "damage_class": "physical"
+  },
+  "Wish": {
+    "name": "wish",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Wood Hammer": {
+    "name": "wood-hammer",
+    "type": "grass",
+    "power": 120,
+    "damage_class": "physical"
+  },
+  "X-Scissor": {
+    "name": "x-scissor",
+    "type": "bug",
+    "power": 80,
+    "damage_class": "physical"
+  },
+  "Yawn": {
+    "name": "yawn",
+    "type": "normal",
+    "power": null,
+    "damage_class": "status"
+  },
+  "Zap Cannon": {
+    "name": "zap-cannon",
+    "type": "electric",
+    "power": 120,
+    "damage_class": "special"
+  },
+  "Zen Headbutt": {
+    "name": "zen-headbutt",
+    "type": "psychic",
+    "power": 80,
+    "damage_class": "physical"
+  }
+}

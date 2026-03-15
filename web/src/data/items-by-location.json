@@ -1,0 +1,186 @@
+{
+  "Cherrygrove City": [
+    { "name": "Old Rod", "category": "key", "note": "Obtained from the Guide Gent" }
+  ],
+  "Violet City": [
+    { "name": "Exp. Share", "category": "other", "note": "Given by a Scientist in Pokémon Center" }
+  ],
+  "Route 32": [
+    { "name": "TM03 Water Pulse", "category": "tm", "note": "From a Fisherman in Pokémon Center" }
+  ],
+  "Sprout Tower": [
+    { "name": "Aubade Orb", "category": "evolution", "note": "From head sage" },
+    { "name": "Chilled Ore", "category": "evolution", "note": "From head sage" },
+    { "name": "Serenade Orb", "category": "evolution", "note": "From head sage" },
+    { "name": "Woodland Ore", "category": "evolution", "note": "From head sage" },
+    { "name": "Fire Stone", "category": "evolution", "note": "From head sage" },
+    { "name": "Thunderstone", "category": "evolution", "note": "From head sage" },
+    { "name": "Water Stone", "category": "evolution", "note": "From head sage" }
+  ],
+  "Ruins of Alph": [
+    { "name": "TM10 Hidden Power", "category": "tm", "note": "Reward for capturing 7 different types of Unown" },
+    { "name": "TM29 Psychic", "category": "tm", "note": "Bottom-right area" },
+    { "name": "TM80 Rock Slide", "category": "tm", "note": "Behind the 'LIGHT' door" },
+    { "name": "Serenade Orb", "category": "evolution", "note": "Item ball behind 'LIGHT' wall" },
+    { "name": "Up-Grade", "category": "evolution", "note": "Gift for catching 14 Unown" },
+    { "name": "Lucky Egg", "category": "other", "note": "Reward for catching 21 Unown" }
+  ],
+  "Route 34": [
+    { "name": "TM40 Aerial Ace", "category": "tm", "note": "Item ball" },
+    { "name": "Oval Stone", "category": "evolution", "note": "Item ball" }
+  ],
+  "Union Cave": [],
+  "Route 33": [],
+  "Slowpoke Well": [],
+  "Azalea Town": [
+    { "name": "TM34 Shock Wave", "category": "tm", "note": "From a man in Pokémon Center" },
+    { "name": "TM46 Thief", "category": "tm", "note": "From a man in town" }
+  ],
+  "Azalea Town Gym": [],
+  "Route 36": [
+    { "name": "TM31 Brick Break", "category": "tm", "note": "From a man" }
+  ],
+  "Route 37": [],
+  "Burned Tower": [
+    { "name": "TM50 Overheat", "category": "tm", "note": "Basement" }
+  ],
+  "Ecruteak City": [
+    { "name": "TM61 Will-O-Wisp", "category": "tm", "note": "From Fantina in Mart" },
+    { "name": "TM65 Shadow Claw", "category": "tm", "note": "In city" },
+    { "name": "TM92 Trick Room", "category": "tm", "note": "From a clown" }
+  ],
+  "Route 38": [],
+  "Route 39": [
+    { "name": "TM19 Giga Drain", "category": "tm", "note": "Item ball" },
+    { "name": "TM53 Energy Ball", "category": "tm", "note": "Gift from a girl" },
+    { "name": "TM62 Silver Wind", "category": "tm", "note": "Found on route" }
+  ],
+  "Olivine City": [
+    { "name": "Metal Coat", "category": "evolution", "note": "From a man in a house" },
+    { "name": "Moon Stone", "category": "evolution", "note": "From a man once a day (night)" },
+    { "name": "Sun Stone", "category": "evolution", "note": "From a man once a day (day)" }
+  ],
+  "Olivine Lighthouse": [
+    { "name": "TM24 Thunderbolt", "category": "tm", "note": "Small shore to the right" },
+    { "name": "TM47 Steel Wing", "category": "tm", "note": "Item ball" },
+    { "name": "TM73 Thunder Wave", "category": "tm", "note": "From Volkner" }
+  ],
+  "Cianwood City": [
+    { "name": "Razor Claw", "category": "evolution", "note": "From a man in a house" },
+    { "name": "Razor Fang", "category": "evolution", "note": "From a man in a house" }
+  ],
+  "Cliff Cave": [
+    { "name": "TM06 Toxic", "category": "tm", "note": "After defeating Petrel" }
+  ],
+  "Route 47": [
+    { "name": "DeepSeaScale", "category": "evolution", "note": "Hidden on beach near Embedded Tower" },
+    { "name": "DeepSeaTooth", "category": "evolution", "note": "Hidden on beach near Cliff Cave exit" },
+    { "name": "TM84 Poison Jab", "category": "tm", "note": "After battling Ariana" }
+  ],
+  "Route 42": [
+    { "name": "Aubade Orb", "category": "evolution", "note": "Item ball" },
+    { "name": "Voltaic Ore", "category": "evolution", "note": "By apricorn trees" }
+  ],
+  "Mt. Mortar": [
+    { "name": "TM76 Stealth Rock", "category": "tm", "note": "Ground, middle entrance" },
+    { "name": "Dusk Stone", "category": "evolution", "note": "Second room" }
+  ],
+  "Route 43": [],
+  "Team Rocket HQ": [
+    { "name": "Dubious Disc", "category": "evolution", "note": "In Hideout" }
+  ],
+  "Route 44": [
+    { "name": "Electirizer", "category": "evolution", "note": "Found on route" }
+  ],
+  "Ice Path": [
+    { "name": "Chilled Ore", "category": "evolution", "note": "Item ball" },
+    { "name": "Magmarizer", "category": "evolution", "note": "Top floor" },
+    { "name": "TM13 Ice Beam", "category": "tm", "note": "Also here" }
+  ],
+  "Mahogany Town": [
+    { "name": "TM07 Hail", "category": "tm", "note": "Shop" },
+    { "name": "TM11 Sunny Day", "category": "tm", "note": "Shop" },
+    { "name": "TM18 Rain Dance", "category": "tm", "note": "Shop" },
+    { "name": "TM37 Sandstorm", "category": "tm", "note": "Shop" },
+    { "name": "TM48 Skill Swap", "category": "tm", "note": "Shop" },
+    { "name": "King's Rock", "category": "evolution", "note": "From a man in Pokémon Center" }
+  ],
+  "Goldenrod City": [
+    { "name": "TM02 Dragon Claw", "category": "tm", "note": "Lottery only" },
+    { "name": "TM13 Ice Beam", "category": "tm", "note": "4,000 Coins in Game Corner" },
+    { "name": "TM24 Thunderbolt", "category": "tm", "note": "4,000 Coins in Game Corner" },
+    { "name": "TM35 Flamethrower", "category": "tm", "note": "4,000 Coins in Game Corner; also Bellchime Trail" },
+    { "name": "TM04 Calm Mind", "category": "tm", "note": "From a man in Pokémon Center" },
+    { "name": "TM08 Bulk Up", "category": "tm", "note": "From a man in Pokémon Center" },
+    { "name": "TM28 Dig", "category": "tm", "note": "Purchasable" },
+    { "name": "TM51 Roost", "category": "tm", "note": "Purchasable" },
+    { "name": "TM55 Brine", "category": "tm", "note": "Mart" },
+    { "name": "TM86 Grass Knot", "category": "tm", "note": "Dept. Store" },
+    { "name": "Fire Stone", "category": "evolution", "note": "Purchasable" },
+    { "name": "Leaf Stone", "category": "evolution", "note": "Purchasable" },
+    { "name": "Thunderstone", "category": "evolution", "note": "Purchasable" },
+    { "name": "Water Stone", "category": "evolution", "note": "Purchasable" },
+    { "name": "Fossils", "category": "other", "note": "One of each free from Archaeological Center (ex. Old Amber); revivable in Goldenrod" },
+    { "name": "Thick Club, Light Ball, Stick, etc.", "category": "other", "note": "From woman in Magnet Train station when showing matching Pokémon" }
+  ],
+  "Route 35": [
+    { "name": "Dawn Stone", "category": "evolution", "note": "Item ball" }
+  ],
+  "Route 40": [
+    { "name": "TM63 Embargo", "category": "tm", "note": "On route" }
+  ],
+  "Route 10": [
+    { "name": "TM70 Flash", "category": "tm", "note": "Free gift in Pokémon Center" }
+  ],
+  "Ilex Forest": [
+    { "name": "Woodland Ore", "category": "evolution", "note": "Item ball" },
+    { "name": "TM81 X-Scissor", "category": "tm", "note": "From Bug Catcher" },
+    { "name": "TM86 Grass Knot", "category": "tm", "note": "From Gardenia" }
+  ],
+  "Victory Road": [
+    { "name": "Protector", "category": "evolution", "note": "First room" }
+  ],
+  "Route 27": [
+    { "name": "Voltaic Ore", "category": "evolution", "note": "Past the whirlpool" }
+  ],
+  "Blackthorn City": [
+    { "name": "Dragon Scale", "category": "evolution", "note": "Gift in Pokémon Center" },
+    { "name": "Dawn Stone", "category": "evolution", "note": "Purchasable" },
+    { "name": "Dusk Stone", "category": "evolution", "note": "Purchasable" },
+    { "name": "Shiny Stone", "category": "evolution", "note": "Purchasable" },
+    { "name": "Super Rod", "category": "key", "note": "From a Fisherman" }
+  ],
+  "Safari Zone": [
+    { "name": "Up-Grade", "category": "evolution", "note": "From a man in Pokémon Center after Rocket invasion" }
+  ],
+  "Pewter City": [
+    { "name": "TM23 Iron Tail", "category": "tm", "note": "Purchasable" }
+  ],
+  "Celadon City": [
+    { "name": "TM26 Earthquake", "category": "tm", "note": "Purchasable" },
+    { "name": "TM53 Energy Ball", "category": "tm", "note": "Purchasable" },
+    { "name": "TM71 Stone Edge", "category": "tm", "note": "Purchasable" },
+    { "name": "TM81 X-Scissor", "category": "tm", "note": "Purchasable" }
+  ],
+  "Vermilion City": [
+    { "name": "TM45 Attract", "category": "tm", "note": "Purchasable" }
+  ],
+  "Cerulean City": [
+    { "name": "TM59 Dragon Pulse", "category": "tm", "note": "Purchasable" }
+  ],
+  "Lavender Town": [
+    { "name": "TM30 Shadow Ball", "category": "tm", "note": "Purchasable" }
+  ],
+  "Viridian City": [
+    { "name": "TM89 U-turn", "category": "tm", "note": "Purchasable" }
+  ],
+  "Saffron City": [
+    { "name": "TM01 Focus Punch", "category": "tm", "note": "Purchasable" }
+  ],
+  "Indigo Plateau": [
+    { "name": "TM71 Stone Edge", "category": "tm", "note": "From a man" }
+  ],
+  "Dark Cave": [
+    { "name": "Reaper Cloth", "category": "evolution", "note": "When entering from Blackthorn side" }
+  ]
+}
